@@ -4,6 +4,11 @@ A full-stack, production-ready task management application designed with a focus
 
 ## Working 
 
+
+https://github.com/user-attachments/assets/627541a7-e8eb-41d2-b8d2-4fbfada5d768
+
+
+
 ## 🚀 Features
 * **Secure Authentication**: User registration and login utilizing Bcrypt password hashing and stateless JSON Web Tokens (JWT).
 * **CRUD Operations**: Complete Create, Read, Update, and Delete functionality for task management.
