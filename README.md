@@ -2,6 +2,8 @@
 
 A full-stack, production-ready task management application designed with a focus on clean architecture, security, and scalability. 
 
+## Working 
+
 ## 🚀 Features
 * **Secure Authentication**: User registration and login utilizing Bcrypt password hashing and stateless JSON Web Tokens (JWT).
 * **CRUD Operations**: Complete Create, Read, Update, and Delete functionality for task management.
@@ -24,57 +26,40 @@ A full-stack, production-ready task management application designed with a focus
 * Node.js (v18+)
 * MySQL Server running locally
 
-### 1. Database Configuration
-1. Open your local MySQL instance.
-2. Create a new database for the project:
-   ```sql
-   CREATE DATABASE task_db;
-   ```
-
-3. Navigate to backend/database.py and update the SQLALCHEMY_DATABASE_URL with your local MySQL credentials:
-
-Python
-SQLALCHEMY_DATABASE_URL = "mysql+pymysql://root:YOUR_PASSWORD@localhost:3306/task_db"
-2. Backend Setup
-Open a terminal and navigate to the backend directory:
-
-Bash
+### 1. Backend Setup
+```
 cd backend
 
 # Create and activate a virtual environment
 python -m venv venv
-
-# On Windows: 
 venv\Scripts\activate
-# On Mac/Linux: 
-# source venv/bin/activate
-
-# Install dependencies
+venv/bin/activate
 pip install -r requirements.txt
-
-# Start the FastAPI server
+```
+#### Start the FastAPI server
+```
 uvicorn main:app --reload
-The backend API will be available at: http://localhost:8000
+```
 
-Interactive API Docs (Swagger): http://localhost:8000/docs
+- The backend API will be available at: http://localhost:8000
 
-3. Frontend Setup
-Open a new terminal and navigate to the frontend directory:
+- Interactive API Docs (Swagger): http://localhost:8000/docs
 
-Bash
+### 2. Frontend Setup
+
+```
 cd frontend
-
-# Install Node modules
 npm install
-
-# Start the React development server
 npm run dev
-The React application will be available at: http://localhost:5173
+```
+### 2. Database Setup
 
-🏗️ Architecture & Scalability
-This application is built with future growth in mind. For a detailed technical breakdown of the architectural decisions—including the use of asynchronous concurrency, stateless authentication, and database indexing—please refer to the SCALABILITY.md file.
+- Navigate to backend/database.py
+- Change credientials to your local MySQL
+- ```
+  SQLALCHEMY_DATABASE_URL = "mysql+pymysql://YOUR_USERNAME:YOUR_PASSWORD@localhost:3306/primetrade_db"
+  ```
+--- 
 
-📜 Logging
-System activity, including server requests and authentication events, is tracked in the app.log file located within the backend directory.
-
-
+## Architecture & Scalability
+This application was built with future growth in mind. For a detailed technical breakdown of the architectural decisions—including the use of asynchronous concurrency, stateless authentication, and database indexing—please refer to the SCALABILITY.md file.
