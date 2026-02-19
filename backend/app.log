@@ -1,0 +1,13 @@
+2026-02-18 19:36:38,823 - INFO - Registering user: naina@gmail.com
+2026-02-18 19:37:10,269 - INFO - Registering user: naina@g.com
+2026-02-18 19:37:14,245 - INFO - Registering user: naina@g.com
+2026-02-18 19:38:48,070 - INFO - Registering user: naina@g.com
+2026-02-18 19:39:37,004 - INFO - Registering user: ajd@gmai.com
+2026-02-18 19:56:00,540 - INFO - Registering user: amdin@g.com
+2026-02-18 19:56:20,015 - WARNING - Failed login attempt for: admin@g.com
+2026-02-18 19:56:37,733 - WARNING - Failed login attempt for: admin@g.com
+2026-02-18 19:56:46,969 - WARNING - Failed login attempt for: admin@g.com
+2026-02-18 19:57:14,131 - INFO - Registering user: admin@g.com
+2026-02-19 12:21:41,963 - INFO - New registration attempt: ja@g.com
+2026-02-19 12:21:42,180 - INFO - New registration attempt: ja@g.com
+2026-02-19 13:58:02,708 - INFO - New registration attempt: a@g.com
